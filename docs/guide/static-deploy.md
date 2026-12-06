@@ -188,7 +188,7 @@ Learn more about Vercel’s [Git Integration](https://vercel.com/docs/concepts/g
    $ cf init .
    ```
 
-   `cf` detects Vite, installs `cf` and `@cloudflare/vite-plugin`, adds the `cloudflare()` plugin to your Vite config, creates `cloudflare.config.ts`, adds a `deploy` script to `package.json`, and updates `.gitignore`.
+   `cf` detects Vite, installs `cf` and `@cloudflare/vite-plugin`, adds the `cloudflare()` plugin to your Vite config, creates [`cloudflare.config.ts`](https://developers.cloudflare.com/cf/projects/cloudflare-config/), adds a `deploy` script to `package.json`, and updates `.gitignore`.
 
 3. Start the local development server and deploy (sign in once with `cf auth login` before deploying):
 
